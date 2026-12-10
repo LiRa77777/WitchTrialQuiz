@@ -289,7 +289,7 @@ function chooseAnswer(selectedValue, selectedButton) {
     selectedButton.classList.add("incorrect");
     feedback.textContent = currentMode === "comic"
       ? `不正解。正解は第${question.episode}話でした。`
-      : `不正解。正解は${question.answerIntroduction}でした。`;
+      : `不正解。正解は「${question.description}」でした。`;
     feedback.className = "feedback bad";
   }
 
