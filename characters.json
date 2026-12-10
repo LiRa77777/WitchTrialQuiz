@@ -1,0 +1,749 @@
+[
+  {
+    "id": "character_001",
+    "name": "桜羽エマ",
+    "introductions": [
+      {
+        "episode": 3,
+        "description": "今回のモデル。"
+      },
+      {
+        "episode": 5,
+        "description": "正しくない人。"
+      },
+      {
+        "episode": 11,
+        "description": "主人公。"
+      },
+      {
+        "episode": 13,
+        "description": "主人公"
+      },
+      {
+        "episode": 17,
+        "description": "主人公"
+      },
+      {
+        "episode": 18,
+        "description": "主人公"
+      },
+      {
+        "episode": 24,
+        "description": "主人公"
+      },
+      {
+        "episode": 26,
+        "description": "犯人"
+      },
+      {
+        "episode": 34,
+        "description": "忌み嫌われるもの"
+      },
+      {
+        "episode": 35,
+        "description": "主人公"
+      },
+      {
+        "episode": 38,
+        "description": "主人公"
+      },
+      {
+        "episode": 40,
+        "description": "主人公"
+      },
+      {
+        "episode": 42,
+        "description": "主人公"
+      },
+      {
+        "episode": 50,
+        "description": "主人公"
+      },
+      {
+        "episode": 55,
+        "description": "主人公"
+      },
+      {
+        "episode": 59,
+        "description": "主人公"
+      },
+      {
+        "episode": 64,
+        "description": "主人公"
+      },
+      {
+        "description": "すべての元凶"
+      },
+      {
+        "description": "炙りビン"
+      },
+      {
+        "description": "幼なじみ"
+      }
+    ]
+  },
+  {
+    "id": "character_002",
+    "name": "二階堂ヒロ",
+    "introductions": [
+      {
+        "episode": 5,
+        "description": "正しい人。"
+      },
+      {
+        "episode": 19,
+        "description": "正しい人"
+      },
+      {
+        "episode": 21,
+        "description": "善良"
+      },
+      {
+        "episode": 44,
+        "description": "正義"
+      },
+      {
+        "episode": 49,
+        "description": "正義"
+      },
+      {
+        "description": "執行者"
+      },
+      {
+        "description": "見張り人"
+      },
+      {
+        "description": "保護者"
+      }
+    ]
+  },
+  {
+    "id": "character_003",
+    "name": "夏目アンアン",
+    "introductions": [
+      {
+        "episode": 14,
+        "description": "働かない人。"
+      },
+      {
+        "episode": 22,
+        "description": "怠惰"
+      },
+      {
+        "episode": 28,
+        "description": "お昼ごはん"
+      },
+      {
+        "episode": 36,
+        "description": "働かない人"
+      },
+      {
+        "episode": 45,
+        "description": "ヒッキー"
+      },
+      {
+        "episode": 52,
+        "description": "引きこもり"
+      },
+      {
+        "episode": 54,
+        "description": "無口"
+      },
+      {
+        "description": "煽り人"
+      },
+      {
+        "description": "文豪"
+      },
+      {
+        "description": "..."
+      }
+    ]
+  },
+  {
+    "id": "character_004",
+    "name": "城ケ崎ノア",
+    "introductions": [
+      {
+        "episode": 3,
+        "description": "アーティスト。"
+      },
+      {
+        "episode": 19,
+        "description": "アーティスト"
+      },
+      {
+        "episode": 29,
+        "description": "無垢"
+      },
+      {
+        "episode": 30,
+        "description": "お絵描き"
+      },
+      {
+        "episode": 32,
+        "description": "アーティスト"
+      },
+      {
+        "episode": 33,
+        "description": "アーティスト"
+      },
+      {
+        "episode": 48,
+        "description": "アーティスト"
+      },
+      {
+        "episode": 56,
+        "description": "アーティスト"
+      },
+      {
+        "episode": 61,
+        "description": "アーティスト"
+      },
+      {
+        "episode": 63,
+        "description": "アーティスト"
+      },
+      {
+        "description": "天才"
+      },
+      {
+        "description": "自由人"
+      },
+      {
+        "description": "自由奔放"
+      }
+    ]
+  },
+  {
+    "id": "character_005",
+    "name": "蓮見レイア",
+    "introductions": [
+      {
+        "episode": 6,
+        "description": "王子様系女子。"
+      },
+      {
+        "episode": 20,
+        "description": "セレブ"
+      },
+      {
+        "episode": 26,
+        "description": "名探偵"
+      },
+      {
+        "episode": 32,
+        "description": "王子様系女子"
+      },
+      {
+        "episode": 37,
+        "description": "王子様系女子"
+      },
+      {
+        "episode": 38,
+        "description": "陽キャ"
+      },
+      {
+        "episode": 41,
+        "description": "有名人"
+      },
+      {
+        "episode": 43,
+        "description": "まつ毛が長い"
+      },
+      {
+        "episode": 55,
+        "description": "役者"
+      },
+      {
+        "episode": 58,
+        "description": "役者"
+      },
+      {
+        "episode": 64,
+        "description": "役者"
+      },
+      {
+        "description": "注目の的"
+      },
+      {
+        "description": "私を見て！"
+      },
+      {
+        "description": "キラキラ"
+      }
+    ]
+  },
+  {
+    "id": "character_006",
+    "name": "佐伯ミリア",
+    "introductions": [
+      {
+        "episode": 4,
+        "description": "ソロ飯ギャル。"
+      },
+      {
+        "episode": 9,
+        "description": "高校デビューギャル。"
+      },
+      {
+        "episode": 16,
+        "description": "高校デビュー"
+      },
+      {
+        "episode": 23,
+        "description": "ギャル"
+      },
+      {
+        "episode": 33,
+        "description": "高校デビューギャル"
+      },
+      {
+        "episode": 34,
+        "description": "高校デビューギャル"
+      },
+      {
+        "episode": 38,
+        "description": "陽キャ？"
+      },
+      {
+        "episode": 39,
+        "description": "高校デビューギャル"
+      },
+      {
+        "episode": 43,
+        "description": "ギャル"
+      },
+      {
+        "episode": 46,
+        "description": "大凶"
+      },
+      {
+        "episode": 51,
+        "description": "ギャル"
+      },
+      {
+        "episode": 61,
+        "description": "ギャル"
+      },
+      {
+        "episode": 62,
+        "description": "ギャル"
+      },
+      {
+        "episode": 63,
+        "description": "ギャル"
+      },
+      {
+        "description": "不幸"
+      },
+      {
+        "description": "ラーメン"
+      },
+      {
+        "description": "若人"
+      }
+    ]
+  },
+  {
+    "id": "character_007",
+    "name": "宝生マーゴ",
+    "introductions": [
+      {
+        "episode": 12,
+        "description": "詐欺師"
+      },
+      {
+        "episode": 16,
+        "description": "恋バナ好き"
+      },
+      {
+        "episode": 27,
+        "description": "詐欺師"
+      },
+      {
+        "episode": 28,
+        "description": "お昼ごはん"
+      },
+      {
+        "episode": 29,
+        "description": "詐欺師"
+      },
+      {
+        "episode": 30,
+        "description": "悪"
+      },
+      {
+        "episode": 46,
+        "description": "詐欺師"
+      },
+      {
+        "episode": 47,
+        "description": "詐欺師"
+      },
+      {
+        "episode": 49,
+        "description": "詐欺師"
+      },
+      {
+        "episode": 56,
+        "description": "詐欺師"
+      },
+      {
+        "episode": 59,
+        "description": "詐欺師"
+      },
+      {
+        "description": "嘘"
+      },
+      {
+        "description": "欺くもの"
+      },
+      {
+        "description": "マーゴ券"
+      }
+    ]
+  },
+  {
+    "id": "character_008",
+    "name": "黒部ナノカ",
+    "introductions": [
+      {
+        "episode": 2,
+        "description": "クール。"
+      },
+      {
+        "episode": 8,
+        "description": "1人行動しがち。"
+      },
+      {
+        "episode": 17,
+        "description": "一匹狼"
+      },
+      {
+        "episode": 23,
+        "description": "一匹狼"
+      },
+      {
+        "episode": 28,
+        "description": "お昼ごはん"
+      },
+      {
+        "episode": 38,
+        "description": "指図しないで…"
+      },
+      {
+        "episode": 42,
+        "description": "ヌルッ"
+      },
+      {
+        "episode": 53,
+        "description": "無口"
+      },
+      {
+        "description": "冷静"
+      },
+      {
+        "description": "傍若無人"
+      },
+      {
+        "description": "神出鬼没"
+      }
+    ]
+  },
+  {
+    "id": "character_009",
+    "name": "紫藤アリサ",
+    "introductions": [
+      {
+        "episode": 2,
+        "description": "不良。"
+      },
+      {
+        "episode": 7,
+        "description": "極悪な不良。"
+      },
+      {
+        "episode": 18,
+        "description": "不良（必要）"
+      },
+      {
+        "episode": 25,
+        "description": "不良"
+      },
+      {
+        "episode": 27,
+        "description": "ウチ色"
+      },
+      {
+        "episode": 32,
+        "description": "教養"
+      },
+      {
+        "episode": 35,
+        "description": "便利"
+      },
+      {
+        "episode": 37,
+        "description": "ヤンキー"
+      },
+      {
+        "episode": 38,
+        "description": "ああん？"
+      },
+      {
+        "episode": 44,
+        "description": "ヤンキー"
+      },
+      {
+        "episode": 60,
+        "description": "あ？"
+      },
+      {
+        "description": "炎"
+      },
+      {
+        "description": "怖い人"
+      },
+      {
+        "description": "いい人"
+      }
+    ]
+  },
+  {
+    "id": "character_010",
+    "name": "橘シェリー",
+    "introductions": [
+      {
+        "episode": 7,
+        "description": "探偵。"
+      },
+      {
+        "episode": 10,
+        "description": "探偵。"
+      },
+      {
+        "episode": 13,
+        "description": "名探偵"
+      },
+      {
+        "episode": 15,
+        "description": "妖精さん"
+      },
+      {
+        "episode": 26,
+        "description": "名探偵"
+      },
+      {
+        "episode": 31,
+        "description": "好奇心"
+      },
+      {
+        "episode": 36,
+        "description": "名探偵"
+      },
+      {
+        "episode": 39,
+        "description": "パシュッ"
+      },
+      {
+        "episode": 40,
+        "description": "探偵"
+      },
+      {
+        "episode": 50,
+        "description": "怪力"
+      },
+      {
+        "episode": 57,
+        "description": "探偵"
+      },
+      {
+        "description": "ゴリラ女"
+      },
+      {
+        "description": "パワー"
+      },
+      {
+        "description": "ワクワク"
+      }
+    ]
+  },
+  {
+    "id": "character_011",
+    "name": "遠野ハンナ",
+    "introductions": [
+      {
+        "episode": 10,
+        "description": "お嬢様。"
+      },
+      {
+        "episode": 12,
+        "description": "お嬢様"
+      },
+      {
+        "episode": 14,
+        "description": "リアクション王。"
+      },
+      {
+        "episode": 20,
+        "description": "お嬢様"
+      },
+      {
+        "episode": 22,
+        "description": "お嬢様"
+      },
+      {
+        "episode": 25,
+        "description": "おかん"
+      },
+      {
+        "episode": 27,
+        "description": "カァ…"
+      },
+      {
+        "episode": 29,
+        "description": "無垢じゃない"
+      },
+      {
+        "episode": 31,
+        "description": "お嬢様"
+      },
+      {
+        "episode": 40,
+        "description": "乗り物"
+      },
+      {
+        "episode": 42,
+        "description": "お嬢様"
+      },
+      {
+        "episode": 43,
+        "description": "お嬢様"
+      },
+      {
+        "episode": 57,
+        "description": "お嬢様"
+      },
+      {
+        "description": "優雅"
+      },
+      {
+        "description": "不憫"
+      },
+      {
+        "description": "ですわー！"
+      }
+    ]
+  },
+  {
+    "id": "character_012",
+    "name": "沢渡ココ",
+    "introductions": [
+      {
+        "episode": 6,
+        "description": "猫耳ストリーマー。"
+      },
+      {
+        "episode": 9,
+        "description": "配信者。"
+      },
+      {
+        "episode": 15,
+        "description": "すぐ煽る人"
+      },
+      {
+        "episode": 21,
+        "description": "ストリーマー"
+      },
+      {
+        "episode": 24,
+        "description": "配信者"
+      },
+      {
+        "episode": 30,
+        "description": "サボり"
+      },
+      {
+        "episode": 41,
+        "description": "ストリーマー"
+      },
+      {
+        "episode": 45,
+        "description": "ストリーマー"
+      },
+      {
+        "episode": 47,
+        "description": "ストリーマー"
+      },
+      {
+        "episode": 48,
+        "description": "ストリーマー"
+      },
+      {
+        "episode": 52,
+        "description": "ストリーマー"
+      },
+      {
+        "episode": 54,
+        "description": "ストリーマー"
+      },
+      {
+        "description": "毒舌"
+      },
+      {
+        "description": "推し活"
+      },
+      {
+        "description": "ネコミミ"
+      }
+    ]
+  },
+  {
+    "id": "character_013",
+    "name": "氷上メルル",
+    "introductions": [
+      {
+        "episode": 8,
+        "description": "治癒持ち。"
+      },
+      {
+        "episode": 28,
+        "description": "神が賜いし糧"
+      },
+      {
+        "episode": 30,
+        "description": "断れない"
+      },
+      {
+        "episode": 44,
+        "description": "弱"
+      },
+      {
+        "episode": 53,
+        "description": "ハーブ"
+      },
+      {
+        "episode": 58,
+        "description": "きのこ"
+      },
+      {
+        "episode": 60,
+        "description": "あの…"
+      },
+      {
+        "episode": 62,
+        "description": "膝枕"
+      },
+      {
+        "description": "気弱い"
+      },
+      {
+        "description": "はわわ..."
+      },
+      {
+        "description": "優しさ"
+      }
+    ]
+  }
+]

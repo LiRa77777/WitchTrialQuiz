@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25182f">
+  <title>「このあと、死にます。」 | 魔法少女ノ魔女裁判 クイズ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="site-header">
+      <p class="eyebrow">魔法少女ノ魔女裁判・公式2コマ漫画</p>
+      <h1>このあと、<span>死にます。</span></h1>
+    </header>
+
+    <section id="home-screen" class="panel start-panel">
+      <div class="ornament">✦</div>
+      <h2>遊ぶクイズを選んでください</h2>
+      <p>挑戦したいクイズのモードを選択してください。</p>
+      <div class="mode-buttons">
+        <button id="comic-mode-button" class="primary-button" disabled>話数当てクイズ</button>
+        <button id="character-mode-button" class="primary-button" disabled>紹介文当てクイズ</button>
+      </div>
+    </section>
+
+    <section id="quiz-screen" class="panel quiz-panel hidden">
+      <div class="quiz-meta">
+        <span id="question-number">第1問 / 10問</span>
+        <span id="score">正解 0</span>
+      </div>
+      <div class="progress-track"><div id="progress-bar"></div></div>
+      <div id="comic-frame" class="comic-frame">
+        <img id="comic-image" alt="公式2コマ漫画" referrerpolicy="no-referrer">
+        <div id="image-fallback" class="image-fallback hidden">
+          <strong>画像を表示できません</strong>
+          <span>回答後に表示されるリンクからXの投稿を確認してください。</span>
+        </div>
+      </div>
+      <div id="character-question" class="character-question hidden">
+        <p class="eyebrow">CHARACTER INTRODUCTION</p>
+        <h2 id="character-question-title" class="question-title"></h2>
+        <p class="character-instruction">該当する登場人物の紹介文を選んでください。</p>
+      </div>
+      <h2 id="comic-question-title" class="question-title">これは何話でしょう？</h2>
+      <div id="choices" class="choices"></div>
+      <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+      <div class="question-actions">
+        <a id="post-link" class="text-link hidden" target="_blank" rel="noopener noreferrer">元の投稿を確認</a>
+        <button id="next-button" class="primary-button hidden">次の問題へ</button>
+      </div>
+    </section>
+
+    <section id="result-screen" class="panel result-panel hidden">
+      <div class="ornament">✦</div>
+      <p class="eyebrow">QUIZ RESULT</p>
+      <h2>クイズ終了！</h2>
+      <p id="result-mode" class="result-mode"></p>
+      <p class="result-score"><strong id="final-score">0</strong><span id="final-total"> / 10 問正解</span></p>
+      <p id="result-message"></p>
+      <a id="share-x-button" class="primary-button share-button" href="#" target="_blank" rel="noopener noreferrer">𝕏 に結果をポストする</a>
+      <div class="result-actions">
+        <button id="retry-button" class="secondary-button">同じクイズをもう一度</button>
+        <button id="home-button" class="secondary-button">トップページへ戻る</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>画像・漫画の著作権は各権利者に帰属します。</p>
+      <p><a href="https://x.com/13witch_Trials" target="_blank" rel="noopener noreferrer">魔法少女ノ魔女裁判 公式X</a></p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
