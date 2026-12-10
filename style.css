@@ -58,3 +58,9 @@ footer a{color:#c9a5d6}
 .character-instruction{margin:0!important;font-size:.9rem}
 .description-choice{text-align:left;font-size:.96rem;line-height:1.7;min-height:100px}
 @media(max-width:480px){.mode-buttons,.result-actions{flex-direction:column}.mode-buttons button,.result-actions button{width:100%}.description-choice{min-height:0}}
+
+/* 紹介文当てクイズのヒント画像 */
+.hint-area{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:18px}
+.hint-button{margin:0}
+.hint-frame{width:100%;padding:10px;background:#140f18;border:1px solid #695271;border-radius:14px;overflow:hidden}
+.hint-frame img{display:block;width:100%;max-height:560px;object-fit:contain;margin:0 auto}

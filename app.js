@@ -192,6 +192,14 @@ function renderQuestion() {
   $("post-link").classList.add("hidden");
   $("choices").innerHTML = "";
 
+  // 紹介文当てクイズのヒント画像は、問題ごとに必ず閉じた状態へ戻す。
+  $("hint-frame").classList.add("hidden");
+  $("hint-button").textContent = "ヒントを見る";
+  $("hint-button").classList.remove("hidden");
+  $("hint-image").removeAttribute("src");
+  $("hint-image").classList.remove("hidden");
+  $("hint-image-fallback").classList.add("hidden");
+
   const isComic = currentMode === "comic";
   $("comic-frame").classList.toggle("hidden", !isComic);
   $("comic-question-title").classList.toggle("hidden", !isComic);
@@ -226,6 +234,29 @@ function renderQuestion() {
     });
   } else {
     $("character-question-title").textContent = `第${question.episode}話に登場する${question.character.name}の紹介文はどれ？`;
+
+    // 問題の話数に対応する漫画画像をヒントとして使用する。
+    const hintComic = allComics.find((comic) =>
+      Number(comic.episode) === question.episode && typeof comic.imageUrl === "string" && comic.imageUrl.trim()
+    );
+    $("hint-button").classList.toggle("hidden", !hintComic);
+    if (hintComic) {
+      $("hint-image").onload = () => {
+        $("hint-image").classList.remove("hidden");
+        $("hint-image-fallback").classList.add("hidden");
+      };
+      $("hint-image").onerror = () => {
+        $("hint-image").classList.add("hidden");
+        $("hint-image-fallback").classList.remove("hidden");
+      };
+      $("hint-image").src = hintComic.imageUrl;
+      $("hint-button").onclick = () => {
+        const opening = $("hint-frame").classList.contains("hidden");
+        $("hint-frame").classList.toggle("hidden", !opening);
+        $("hint-button").textContent = opening ? "ヒントを隠す" : "ヒントを見る";
+      };
+    }
+
     makeCharacterChoices(question).forEach((introduction) => {
       const button = document.createElement("button");
       button.className = "choice-button description-choice";
@@ -252,15 +283,13 @@ function chooseAnswer(selectedValue, selectedButton) {
   const feedback = $("feedback");
   if (String(selectedValue) === answerValue) {
     correctCount++;
-    feedback.textContent = currentMode === "comic"
-      ? `正解！ 第${question.episode}話です。`
-      : `正解！ ${question.character.name}の第${question.episode}話の紹介文です。`;
+    feedback.textContent = `正解！`;
     feedback.className = "feedback good";
   } else {
     selectedButton.classList.add("incorrect");
     feedback.textContent = currentMode === "comic"
       ? `不正解。正解は第${question.episode}話でした。`
-      : `不正解。正解は${question.character.name}の第${question.episode}話の紹介文でした。`;
+      : `不正解。正解は${question.answerIntroduction}でした。`;
     feedback.className = "feedback bad";
   }
 

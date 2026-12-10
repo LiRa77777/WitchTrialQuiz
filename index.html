@@ -41,6 +41,16 @@
         <p class="eyebrow">CHARACTER INTRODUCTION</p>
         <h2 id="character-question-title" class="question-title"></h2>
         <p class="character-instruction">該当する登場人物の紹介文を選んでください。</p>
+        <div class="hint-area">
+          <button id="hint-button" class="secondary-button hint-button" type="button">ヒントを見る</button>
+          <div id="hint-frame" class="hint-frame hidden">
+            <img id="hint-image" alt="該当話のヒント画像" referrerpolicy="no-referrer">
+            <div id="hint-image-fallback" class="image-fallback hidden">
+              <strong>画像を表示できません</strong>
+              <span>画像URLを確認してください。</span>
+            </div>
+          </div>
+        </div>
       </div>
       <h2 id="comic-question-title" class="question-title">これは何話でしょう？</h2>
       <div id="choices" class="choices"></div>
