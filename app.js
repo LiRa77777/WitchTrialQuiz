@@ -292,7 +292,7 @@ function finishGame() {
     `${modeTitle}`,
     `${activeQuestionCount}問中 ${correctCount}問正解！`,
     resultComment,
-    "\n"
+    ""
   ].join("\n");
   $("share-x-button").href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${gameUrl.toString()}`;
   showScreen("result-screen");
